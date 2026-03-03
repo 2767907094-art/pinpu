@@ -1,0 +1,7874 @@
+[
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0900.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0901.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0902.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0903.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0904.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0905.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0906.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0907.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0908.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0909.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0910.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0911.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0912.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0913.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0914.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0915.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0916.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0917.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0918.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0919.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0920.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0921.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0922.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0923.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0924.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0925.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0926.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0927.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0928.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0929.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0930.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0931.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0932.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0933.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0934.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0935.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0936.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0937.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0938.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0939.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0940.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0941.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0942.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0943.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0944.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0945.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0946.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0947.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0948.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0949.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0950.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0951.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0952.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0953.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0954.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0955.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0956.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0957.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0958.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0959.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0960.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0961.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0962.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0963.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0964.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0965.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0966.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0967.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0968.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0969.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0970.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0971.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0972.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0973.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0974.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0975.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0976.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0977.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0978.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0979.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0980.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0981.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0982.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "该波形图在特定频率处（如200Hz附近）有明显的异常幅值突出，判断为电机轴承存在严重故障，建议停机检修。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\故障\\sample_0983.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0000.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0001.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0002.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0003.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0004.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0005.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0006.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0007.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0008.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0009.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0010.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0011.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0012.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0013.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0014.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0015.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0016.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0017.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0018.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0019.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0020.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0021.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0022.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0023.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0024.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0025.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0026.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0027.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0028.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0029.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0030.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0031.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0032.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0033.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0034.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0035.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0036.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0037.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0038.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0039.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0040.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0041.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0042.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0043.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0044.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0045.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0046.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0047.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0048.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0049.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0050.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0051.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0052.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0053.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0054.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0055.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0056.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0057.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0058.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0059.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0060.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0061.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0062.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0063.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0064.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0065.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0066.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0067.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0068.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0069.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0070.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0071.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0072.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0073.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0074.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0075.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0076.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0077.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0078.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0079.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0080.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0081.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0082.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0083.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0084.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0085.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0086.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0087.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0088.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0089.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0090.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0091.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0092.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0093.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0094.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0095.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0096.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0097.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0098.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0099.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0100.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0101.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0102.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0103.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0104.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0105.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0106.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0107.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0108.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0109.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0110.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0111.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0112.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0113.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0114.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0115.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0116.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0117.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0118.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0119.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0120.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0121.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0122.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0123.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0124.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0125.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0126.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0127.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0128.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0129.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0130.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0131.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0132.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0133.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0134.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0135.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0136.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0137.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0138.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0139.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0140.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0141.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0142.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0143.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0144.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0145.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0146.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0147.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0148.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0149.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0150.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0151.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0152.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0153.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0154.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0155.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0156.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0157.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0158.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0159.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0160.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0161.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0162.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0163.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0164.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0165.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0166.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0167.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0168.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0169.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0170.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0171.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0172.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0173.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0174.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0175.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0176.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0177.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0178.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0179.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0180.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0181.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0182.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0183.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0184.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0185.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0186.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0187.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0188.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0189.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0190.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0191.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0192.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0193.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0194.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0195.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0196.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0197.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0198.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0199.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0200.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0201.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0202.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0203.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0204.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0205.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0206.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0207.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0208.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0209.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0210.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0211.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0212.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0213.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0214.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0215.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0216.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0217.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0218.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0219.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0220.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0221.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0222.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0223.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0224.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0225.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0226.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0227.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0228.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0229.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0230.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0231.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0232.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0233.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0234.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0235.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0236.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0237.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0238.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0239.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0240.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0241.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0242.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0243.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0244.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0245.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0246.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0247.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0248.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0249.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0250.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0251.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0252.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0253.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0254.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0255.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0256.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0257.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0258.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0259.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0260.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0261.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0262.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0263.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0264.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0265.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0266.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0267.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0268.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0269.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0270.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0271.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0272.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0273.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0274.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0275.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0276.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0277.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0278.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0279.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0280.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0281.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0282.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0283.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0284.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0285.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0286.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0287.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0288.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0289.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0290.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0291.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0292.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0293.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0294.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0295.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0296.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0297.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0298.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0299.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0300.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0301.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0302.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0303.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0304.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0305.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0306.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0307.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0308.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0309.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0310.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0311.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0312.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0313.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0314.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0315.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0316.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0317.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0318.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0319.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0320.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0321.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0322.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0323.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0324.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0325.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0326.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0327.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0328.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0329.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0330.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0331.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0332.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0333.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0334.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0335.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0336.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0337.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0338.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0339.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0340.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0341.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0342.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0343.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0344.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0345.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0346.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0347.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0348.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0349.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0350.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0351.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0352.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0353.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0354.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0355.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0356.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0357.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0358.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0359.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0360.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0361.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0362.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0363.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0364.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0365.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0366.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0367.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0368.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0369.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0370.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0371.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0372.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0373.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0374.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0375.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0376.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0377.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0378.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0379.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0380.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0381.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0382.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0383.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0384.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0385.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0386.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0387.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0388.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0389.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0390.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0391.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0392.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0393.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0394.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0395.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0396.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0397.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0398.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0399.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0400.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0401.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0402.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0403.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0404.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0405.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0406.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0407.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0408.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0409.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0410.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0411.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0412.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0413.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0414.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0415.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0416.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0417.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0418.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0419.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0420.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0421.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0422.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0423.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0424.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0425.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0426.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0427.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0428.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0429.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0430.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0431.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0432.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0433.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0434.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0435.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0436.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0437.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0438.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0439.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0440.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0441.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0442.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0443.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0444.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0445.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0446.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0447.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0448.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0449.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0450.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0451.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0452.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0453.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0454.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0455.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0456.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0457.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0458.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0459.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0460.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0461.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0462.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0463.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0464.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0465.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0466.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0467.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0468.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0469.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0470.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0471.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0472.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0473.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0474.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0475.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0476.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0477.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0478.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0479.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0480.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0481.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0482.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0483.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0484.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0485.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0486.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0487.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0488.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0489.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0490.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0491.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0492.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0493.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0494.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0495.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0496.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0497.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0498.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0499.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0500.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0501.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0502.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0503.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0504.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0505.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0506.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0507.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0508.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0509.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0510.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0511.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0512.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0513.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0514.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0515.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0516.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0517.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0518.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0519.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0520.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0521.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0522.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0523.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0524.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0525.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0526.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0527.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0528.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0529.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0530.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0531.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0532.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0533.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0534.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0535.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0536.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0537.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0538.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0539.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0540.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0541.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0542.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0543.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0544.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0545.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0546.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0547.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0548.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0549.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0550.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0551.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0552.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0553.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0554.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0555.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0556.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0557.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0558.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0559.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0560.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0561.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0562.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0563.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0564.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0565.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0566.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0567.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0568.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0569.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0570.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0571.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0572.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0573.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0574.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0575.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0576.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0577.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0578.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0579.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0580.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0581.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0582.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0583.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0584.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0585.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0586.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0587.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0588.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0589.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0590.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0591.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0592.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0593.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0594.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0595.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0596.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0597.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0598.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0599.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0600.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0601.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0602.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0603.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0604.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0605.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0606.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0607.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0608.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0609.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0610.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0611.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0612.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0613.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0614.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0615.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0616.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0617.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0618.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0619.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0620.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0621.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0622.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0623.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0624.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0625.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0626.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0627.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0628.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0629.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0630.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0631.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0632.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0633.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0634.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0635.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0636.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0637.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0638.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0639.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0640.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0641.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0642.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0643.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0644.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0645.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0646.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0647.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0648.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0649.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0650.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0651.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0652.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0653.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0654.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0655.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0656.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0657.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0658.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0659.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0660.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0661.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0662.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0663.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0664.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0665.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0666.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0667.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0668.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0669.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0670.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0671.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0672.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0673.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0674.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0675.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0676.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0677.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0678.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0679.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0680.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0681.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0682.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0683.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0684.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0685.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0686.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0687.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0688.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0689.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0690.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0691.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0692.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0693.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0694.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0695.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0696.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0697.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0698.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形平稳，各项频率指标均在正常范围内，设备运行状态良好，处于健康状态。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\健康\\sample_0699.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0700.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0701.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0702.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0703.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0704.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0705.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0706.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0707.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0708.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0709.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0710.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0711.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0712.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0713.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0714.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0715.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0716.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0717.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0718.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0719.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0720.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0721.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0722.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0723.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0724.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0725.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0726.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0727.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0728.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0729.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0730.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0731.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0732.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0733.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0734.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0735.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0736.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0737.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0738.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0739.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0740.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0741.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0742.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0743.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0744.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0745.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0746.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0747.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0748.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0749.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0750.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0751.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0752.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0753.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0754.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0755.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0756.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0757.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0758.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0759.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0760.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0761.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0762.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0763.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0764.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0765.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0766.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0767.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0768.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0769.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0770.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0771.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0772.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0773.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0774.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0775.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0776.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0777.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0778.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0779.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0780.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0781.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0782.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0783.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0784.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0785.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0786.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0787.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0788.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0789.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0790.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0791.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0792.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0793.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0794.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0795.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0796.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0797.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0798.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0799.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0800.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0801.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0802.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0803.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0804.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0805.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0806.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0807.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0808.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0809.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0810.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0811.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0812.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0813.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0814.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0815.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0816.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0817.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0818.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0819.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0820.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0821.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0822.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0823.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0824.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0825.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0826.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0827.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0828.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0829.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0830.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0831.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0832.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0833.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0834.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0835.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0836.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0837.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0838.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0839.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0840.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0841.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0842.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0843.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0844.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0845.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0846.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0847.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0848.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0849.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0850.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0851.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0852.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0853.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0854.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0855.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0856.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0857.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0858.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0859.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0860.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0861.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0862.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0863.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0864.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0865.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0866.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0867.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0868.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0869.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0870.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0871.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0872.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0873.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0874.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0875.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0876.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0877.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0878.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0879.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0880.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0881.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0882.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0883.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0884.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0885.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0886.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0887.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0888.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0889.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0890.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0891.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0892.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0893.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0894.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0895.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0896.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0897.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0898.png"
+    ]
+  },
+  {
+    "instruction": "分析该波形图中的频率异常。",
+    "input": "",
+    "output": "波形出现轻微异常波动，幅值有所上升，建议加强监测，防止故障进一步扩大。",
+    "images": [
+      "d:\\pinpu\\spectrum_images\\预警\\sample_0899.png"
+    ]
+  }
+]
